@@ -13,16 +13,16 @@
     "@aws-sdk/client-s3": "^3.981.0",
     "@prisma/adapter-pg": "^7.3.0",
     "@prisma/client": "^7.3.0",
-    "csv-parse": "^6.1.0",
+    "csv-parse": "^7.0.3",
     "csv-stringify": "^6.6.0",
     "dotenv": "^17.2.3",
     "google-auth-library": "^10.5.0",
-    "next": "16.1.6",
+    "next": "^16.5.0",
     "pg": "^8.18.0",
     "prisma": "^7.3.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "sharp": "^0.34.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -31,8 +31,11 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.1.6",
+    "eslint-config-next": "^16.5.0",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "effect": "3.22.6"
   }
 }
